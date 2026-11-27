@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <path d="m16 69 52-52h66a10 10 0 0 1 10 10v66l-52 52a10 10 0 0 1-14 0L16 83a10 10 0 0 1 0-14Z" fill="#9bc5ff" stroke="#193d70" stroke-width="3"/>
+  <circle cx="120" cy="41" r="8" fill="#fff" stroke="#193d70" stroke-width="3"/>
+  <path d="m125 35 19-20" stroke="#193d70" stroke-width="3"/>
+  <text x="79" y="99" text-anchor="middle" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#193d70">10%</text>
+</svg>
